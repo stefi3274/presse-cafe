@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — Presse Café Pétion-Ville (démo)</title>
+<meta name="description" content="La carte de Presse Café : accras, lambi, cabri grillé, dinde créole, brunch dominical, chocolat chaud haïtien et desserts maison.">
+<meta property="og:title" content="Menu — Presse Café Pétion-Ville (démo)">
+<meta property="og:description" content="La carte de Presse Café : accras, lambi, cabri grillé, dinde créole, brunch dominical, chocolat chaud haïtien et desserts maison.">
+<meta name="theme-color" content="#1c1410">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Archivo:wght@300;400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="demo-flag">✦ Démonstration conçue par SteFi Services — ceci n'est pas le site officiel de Presse Café</div>
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="brand">
+      <span class="mark">P</span>
+      <span class="bn">Presse Café<small>Pétion-Ville</small></span>
+    </a>
+    <nav class="menu" id="menu">
+        <a href="index.html">Accueil</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="evenements.html">Événements</a>
+        <a href="brunch-soirees.html">Brunch & Soirées</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="cta">Réserver</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap reveal">
+    <span class="eyebrow on-dark">La carte</span>
+    <h1>Notre <em>menu</em></h1>
+    <p>Cuisine créole faite maison, du petit-déjeuner aux soirées. Voici une sélection — la carte évolue au fil des saisons.</p>
+    <div class="crumbs"><a href="index.html">Accueil</a> › Menu</div>
+  </div>
+</section>
+
+<section style="padding-top:54px">
+  <div class="wrap">
+    <div class="menu-cats reveal">
+      <button data-c="tous" class="on">Tout</button>
+      <button data-c="entrees">Entrées</button>
+      <button data-c="plats">Plats</button>
+      <button data-c="brunch">Brunch</button>
+      <button data-c="boissons">Café &amp; boissons</button>
+      <button data-c="desserts">Desserts</button>
+    </div>
+    <div class="menu-grid reveal">
+      <div class="dish" data-c="entrees"><div class="d-main"><span class="d-name">Accras de morue</span><span class="d-tag">Populaire</span><div class="d-desc">Beignets croustillants, sauce piquante maison.</div></div></div>
+      <div class="dish" data-c="entrees"><div class="d-main"><span class="d-name">Lambi en sauce</span><div class="d-desc">Conque de lambi mijotée, épices créoles.</div></div></div>
+      <div class="dish" data-c="entrees"><div class="d-main"><span class="d-name">Soupe joumou</span><div class="d-desc">La soupe au giraumon, tradition haïtienne.</div></div></div>
+      <div class="dish" data-c="entrees"><div class="d-main"><span class="d-name">Salade du café</span><div class="d-desc">Légumes frais, vinaigrette maison.</div></div></div>
+
+      <div class="dish" data-c="plats"><div class="d-main"><span class="d-name">Cabri grillé</span><span class="d-tag">Signature</span><div class="d-desc">Cabri mariné et grillé, bananes pesées, pikliz.</div></div></div>
+      <div class="dish" data-c="plats"><div class="d-main"><span class="d-name">Dinde créole</span><div class="d-desc">Ailes de dinde en sauce créole, riz collé.</div></div></div>
+      <div class="dish" data-c="plats"><div class="d-main"><span class="d-name">Poisson gros sel</span><div class="d-desc">Poisson frais, sauce légère, légumes du jour.</div></div></div>
+      <div class="dish" data-c="plats"><div class="d-main"><span class="d-name">Griot de porc</span><div class="d-desc">Porc mariné et frit, bananes pesées, pikliz.</div></div></div>
+      <div class="dish" data-c="plats"><div class="d-main"><span class="d-name">Poulet boucané</span><div class="d-desc">Poulet fumé à la créole, accompagnements.</div></div></div>
+      <div class="dish" data-c="plats"><div class="d-main"><span class="d-name">Riz djon-djon</span><div class="d-desc">Riz noir aux champignons, spécialité haïtienne.</div></div></div>
+
+      <div class="dish" data-c="brunch"><div class="d-main"><span class="d-name">Brunch complet</span><span class="d-tag">Dimanche</span><div class="d-desc">Assortiment chaud &amp; froid, œufs, charcuterie, fruits.</div></div></div>
+      <div class="dish" data-c="brunch"><div class="d-main"><span class="d-name">Œufs créoles</span><div class="d-desc">Œufs, sauce tomate épicée, pain maison.</div></div></div>
+      <div class="dish" data-c="brunch"><div class="d-main"><span class="d-name">Spaghetti du matin</span><div class="d-desc">Le classique haïtien du petit-déjeuner.</div></div></div>
+
+      <div class="dish" data-c="boissons"><div class="d-main"><span class="d-name">Chocolat chaud haïtien</span><span class="d-tag">Incontournable</span><div class="d-desc">Cacao épicé à la cannelle, onctueux.</div></div></div>
+      <div class="dish" data-c="boissons"><div class="d-main"><span class="d-name">Café haïtien</span><div class="d-desc">Expresso, cappuccino ou café filtre local.</div></div></div>
+      <div class="dish" data-c="boissons"><div class="d-main"><span class="d-name">Jus naturels</span><div class="d-desc">Corossol, chadèque, grenadia selon arrivage.</div></div></div>
+      <div class="dish" data-c="boissons"><div class="d-main"><span class="d-name">Cocktails &amp; rhum</span><div class="d-desc">Sélection de rhums haïtiens et cocktails maison.</div></div></div>
+
+      <div class="dish" data-c="desserts"><div class="d-main"><span class="d-name">Pain patate</span><div class="d-desc">Gâteau de patate douce épicé, tradition.</div></div></div>
+      <div class="dish" data-c="desserts"><div class="d-main"><span class="d-name">Tarte à l'oignon</span><div class="d-desc">La fameuse tarte salée-sucrée de la maison.</div></div></div>
+      <div class="dish" data-c="desserts"><div class="d-main"><span class="d-name">Douceurs du jour</span><div class="d-desc">Demandez la sélection de desserts maison.</div></div></div>
+    </div>
+
+    <p style="text-align:center;color:var(--muted);font-size:.86rem;margin-top:40px" class="reveal">Carte indicative pour la démo. Les prix sont communiqués sur place ou par téléphone.</p>
+
+    <div style="margin-top:46px" class="reveal">
+      <div class="cta-band">
+        <h2>Une faim de <em>créole</em> ?</h2>
+        <p>Réservez votre table ou renseignez-vous sur les plats du jour.</p>
+        <a href="contact.html" class="btn btn-primary">Réserver <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-brand">
+        <a href="index.html" class="brand">
+          <span class="mark">P</span>
+          <span class="bn">Presse Café<small>Pétion-Ville</small></span>
+        </a>
+        <p>Café-restaurant &amp; espace événementiel au cœur de Pétion-Ville. Cuisine créole, ambiance jazz et soirées live.</p>
+      </div>
+      <div>
+        <h4>Visiter</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="evenements.html">Événements</a></li>
+          <li><a href="brunch-soirees.html">Brunch & Soirées</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Nous trouver</h4>
+        <ul>
+          <li><span>28, rue Rigaud, Pétion-Ville</span></li>
+          <li><a href="tel:50928169292">+509 28 16 9292</a></li>
+          <li><span>Lun 7h–21h · Mar–Sam 7h–23h</span></li>
+          <li><span>Dimanche : fermé</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span class="year"></span> Presse Café — Démo. Tous droits réservés.</span>
+      <span>Conçu par SteFi Services</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/50928169292?text=Bonjour%20Presse%20Caf%C3%A9" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 .4C7.4.4.4 7.4.4 16c0 2.8.7 5.4 2 7.8L.3 31.6l8-2.1c2.3 1.2 4.9 1.9 7.7 1.9 8.6 0 15.6-7 15.6-15.6S24.6.4 16 .4zm0 28.2c-2.5 0-4.8-.7-6.8-1.8l-.5-.3-4.7 1.2 1.3-4.6-.3-.5c-1.3-2-2-4.4-2-6.8C3.2 9 9 3.2 16 3.2S28.8 9 28.8 16 23 28.6 16 28.6zm7.1-9.6c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2s-1 1.3-1.2 1.5c-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.2-2.7-.2-.4 0-.6.2-.8.2-.2.4-.4.5-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.7-.9-.7h-.7c-.2 0-.6.1-1 .5-.3.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.6 4 6.4 5.6.9.4 1.6.6 2.1.8.9.3 1.7.2 2.3.1.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.6.2-1.8-.1-.1-.3-.2-.7-.4z"/></svg><span class="t">Réserver une table</span>
+</a>
+<script src="js/main.js"></script>
+</body>
+</html>
